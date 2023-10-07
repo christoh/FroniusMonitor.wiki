@@ -1,0 +1,13 @@
+Welcome to the FroniusMonitor wiki!
+
+## Main Screen
+![image](https://github.com/christoh/FroniusMonitor/assets/17645550/b781e860-3146-4ed9-8aa2-9b701ccd9749)
+
+## Energy Flow (no technician password required)
+![image](https://github.com/christoh/FroniusMonitor/assets/17645550/c8b3ebf8-ab08-4974-8a49-45700b1df744)
+
+## Setup Modbus (no technician password required)
+![image](https://github.com/christoh/FroniusMonitor/assets/17645550/5ab79cd3-fb89-41a7-9c47-5d598a99dc2c)
+
+Some Inverter Settings (requires technician password to edit)
+![image](https://github.com/christoh/FroniusMonitor/assets/17645550/f086d247-4959-4001-9cb5-c530311e1e20)
