@@ -1,7 +1,7 @@
 ## Screenshots
 
 ### Main Screen
-![image](https://github.com/christoh/FroniusMonitor/assets/17645550/b781e860-3146-4ed9-8aa2-9b701ccd9749)
+![image](https://github.com/christoh/FroniusMonitor/assets/17645550/cd634a32-a9be-466d-8b1c-cd1d0f1e2edc)
 
 ### Energy Flow (no technician password required)
 ![image](https://github.com/christoh/FroniusMonitor/assets/17645550/c8b3ebf8-ab08-4974-8a49-45700b1df744)
